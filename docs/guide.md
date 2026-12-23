@@ -75,3 +75,4 @@ git push origin main
 | 只改工作流文件后没有自动运行 | 推送事件的 `paths` 不包含该工作流文件 | 这是预期的过滤行为；可修改 `docs/` 或 `mkdocs.yml` 后一起推送，或手动运行工作流 |
 | 页面 404 | 尚未完成第一次部署，或访问地址拼写错误 | 确认 Actions 成功且远端存在 `gh-pages`，注意仓库名大小写不改变 Pages 路径 |
 | 本地构建有警告 | 导航引用了不存在的文件、链接失效等 | 根据报错位置修复 Markdown 或 `nav`，直到 `mkdocs build --strict` 通过 |
+| `Set up Python` 提示没有匹配的依赖文件 | 启用了 `cache: pip`，但仓库中没有 `requirements.txt` 或 `pyproject.toml` | 删除该缓存选项，继续用 `pip install mkdocs-material` 安装；或者补充依赖清单后再启用缓存 |
