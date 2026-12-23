@@ -1,0 +1,53 @@
+site_name: 瑾怡的文档实验站
+site_url: https://zjy1022-nb.github.io/my-docs/
+site_description: 开源软件开发实验七——用 MkDocs 与 GitHub Actions 发布静态文档
+site_author: 张瑾怡
+repo_url: https://github.com/ZJY1022-nb/my-docs
+repo_name: ZJY1022-nb/my-docs
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 张瑾怡 · 开源软件开发实验七
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: 切换至深色模式
+    - scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: 切换至浅色模式
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.suggest
+    - toc.follow
+
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 指南: guide.md
+  - API: api.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra:
+  generator: false
